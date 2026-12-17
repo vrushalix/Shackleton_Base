@@ -167,14 +167,6 @@ export default function EngineeringTab() {
       <div className="eq">Shield mass: M = A·x·ρ      [A m², x m, ρ ≈ 1500 kg/m³] → kg</div>
       <div className="eq">Shield dose: D = D₀·exp(−x/λ)      [illustrative only]</div>
 
-      <h2>Assumptions to review</h2>
-      <ul>
-        <li>All modules are conceptual and inspired by a TV production set; dimensions beyond the CAD sheets are inferred (see development log).</li>
-        <li>Per-module load, crew capacity and mass are planning assumptions, not design data.</li>
-        <li>Calculators use first-order relations; none replaces thermal, radiation-transport or structural analysis.</li>
-        <li>Reference module sizing: inner module {MOD['D1'].r! * 2} m diameter, 3.0 m interior height (CAD: 19'-9" overall, 7'-3" height).</li>
-      </ul>
-
       <h2>References</h2>
       <RefList />
     </div>
